@@ -1,0 +1,6 @@
+{
+  "name": "Купи Заедно",
+  "description": "B2B платформа за збирна набавка за мали бизниси во Северна Македонија. Обединете нарачки, отклучете големопродажни рабати и следете ја секоја уплата транспарентно.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
